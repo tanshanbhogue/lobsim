@@ -1,0 +1,11 @@
+# Go
+/lobsim
+*.exe
+*.test
+*.out
+
+# Profiling artifacts
+*.prof
+
+# OS
+.DS_Store
